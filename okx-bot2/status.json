@@ -1,8 +1,8 @@
 {
- "breakeven_moves": 23,
- "cash": "716.4831925863635289377714594",
- "equity": "984.5285193842617589196005226",
- "fees_paid": "15.98957167720820205051214391",
+ "breakeven_moves": 24,
+ "cash": "854.0596753653286732638158274",
+ "equity": "983.8742909548861721087465064",
+ "fees_paid": "16.29901168918828290480455561",
  "halted": false,
  "levels": {
   "BTC-USDT-SWAP": {
@@ -50,31 +50,16 @@
    ],
    "stop": "46529.224",
    "trailing": false
-  },
-  "ETH-USDT-SWAP": {
-   "be_moved": false,
-   "entry": "1455.48",
-   "margin": "137.3503799245812902714394103",
-   "notional": "412.0511397737438708143182308",
-   "opened_at": "2026-12-10T22:37:08Z",
-   "peak": "1456.49",
-   "qty": "0.2831032647468490606633675700",
-   "rung_idx": 0,
-   "rungs": [
-    "1581.4080"
-   ],
-   "stop": "1420.1572",
-   "trailing": false
   }
  },
  "prices": {
-  "BTC-USDT-SWAP": "47277.7",
-  "ETH-USDT-SWAP": "1456.49"
+  "BTC-USDT-SWAP": "47207.2",
+  "ETH-USDT-SWAP": "1456.54"
  },
- "realized": "-3.769242812151876578149939802",
+ "realized": "-3.543139957768022523544982098",
  "strategy": "S2-paper-hourly-ladder-volgate",
- "trades": 24,
- "ts": "2026-12-10T22:37:38Z",
+ "trades": 25,
+ "ts": "2026-12-10T22:42:38Z",
  "vol_paused": false,
- "wins": 23
+ "wins": 24
 }
