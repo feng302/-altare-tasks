@@ -1,0 +1,18 @@
+{
+ "ts_utc": "2026-12-10T21:07:21Z",
+ "mode": "demo",
+ "uptime_seconds": 1,
+ "api_stale_seconds": 0,
+ "equity_start": "4993.4",
+ "realized_total": "0",
+ "wins": 0,
+ "losses": 0,
+ "trades": 0,
+ "consec_losses": 0,
+ "breakeven_count": 0,
+ "total_halt": false,
+ "halt_until": "",
+ "positions": {},
+ "levels": {},
+ "last_decision": ""
+}
