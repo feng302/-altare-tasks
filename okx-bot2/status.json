@@ -36,13 +36,13 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "46565",
-  "ETH-USDT-SWAP": "1446.28"
+  "BTC-USDT-SWAP": "46741.7",
+  "ETH-USDT-SWAP": "1452.09"
  },
  "realized": "-12.78603636713833471284802851",
  "strategy": "S2-paper-hourly-ladder-volgate",
  "trades": 31,
- "ts": "2026-12-11T03:22:52Z",
+ "ts": "2026-12-11T03:27:52Z",
  "vol_paused": false,
  "wins": 29
 }
