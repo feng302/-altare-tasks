@@ -1,7 +1,7 @@
 {
- "ts_utc": "2026-12-11T15:57:25Z",
+ "ts_utc": "2026-12-11T16:02:28Z",
  "mode": "demo",
- "uptime_seconds": 67805,
+ "uptime_seconds": 68108,
  "api_stale_seconds": 0,
  "equity_start": "4993.4",
  "realized_total": "0",
@@ -13,6 +13,19 @@
  "total_halt": false,
  "halt_until": "",
  "positions": {},
- "levels": {},
+ "levels": {
+  "BTC-USDT-SWAP": {
+   "support": "40762",
+   "resistance": "51434.9",
+   "prev_close": "46680.8",
+   "date": "2026-12-12"
+  },
+  "ETH-USDT-SWAP": {
+   "support": "1242.15",
+   "resistance": "1566.89",
+   "prev_close": "1438.94",
+   "date": "2026-12-12"
+  }
+ },
  "last_decision": ""
 }
