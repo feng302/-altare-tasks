@@ -11,7 +11,7 @@
     "51434.9"
    ],
    "day": "2026-12-12",
-   "hour_key": "2026-12-13T00",
+   "hour_key": "2026-12-13T01",
    "hourly": [
     "46356.4",
     "48287.9"
@@ -23,9 +23,9 @@
     "1566.89"
    ],
    "day": "2026-12-12",
-   "hour_key": "2026-12-13T00",
+   "hour_key": "2026-12-13T01",
    "hourly": [
-    "1431.84",
+    "1432.4",
     "1479"
    ]
   }
@@ -36,13 +36,13 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "47973.8",
-  "ETH-USDT-SWAP": "1466.38"
+  "BTC-USDT-SWAP": "47940",
+  "ETH-USDT-SWAP": "1465.78"
  },
  "realized": "-11.88992671636001913486271163",
  "strategy": "S2-paper-hourly-ladder-volgate",
  "trades": 35,
- "ts": "2026-12-12T16:58:08Z",
+ "ts": "2026-12-12T17:03:08Z",
  "vol_paused": false,
  "wins": 33
 }
