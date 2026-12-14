@@ -1,9 +1,9 @@
 {
  "breakeven_moves": 0,
- "cash": "920.5078888888888888888888889",
- "combined_risk_pct": "0.004999999999999999999999999999",
- "equity": "995.2700200122255627578717784",
- "fees_paid": "0.04766666666666666666666666666",
+ "cash": "994.7890233333333333333333333",
+ "combined_risk_pct": "0",
+ "equity": "994.7890233333333333333333333",
+ "fees_paid": "0.1643100000000000000000000000",
  "halted": false,
  "levels": {
   "BTC-USDT-SWAP": {
@@ -31,41 +31,22 @@
    ]
   }
  },
- "losses": 0,
+ "losses": 1,
  "maker_fills": 1,
- "max_drawdown": "0.006139626251647156831395490503",
+ "max_drawdown": "0.006411149262872466474801793905",
  "missed_fills": 0,
  "partial_exits": 0,
  "pending": {},
- "positions": {
-  "BTC-USDT-SWAP": {
-   "be_moved": false,
-   "entry": "46607.8613",
-   "initial_stop": "45630.074",
-   "margin": "79.44444444444444444444444443",
-   "notional": "238.3333333333333333333333333",
-   "opened_at": "2026-12-14T16:52:43Z",
-   "peak": "46853.4",
-   "qty": "0.005113586564276300172849453045",
-   "realized_cum": "-0.04766666666666666666666666666",
-   "rung_idx": 0,
-   "rungs": [
-    "47379.13065",
-    "48570.270"
-   ],
-   "stop": "45630.074",
-   "trailing": false
-  }
- },
+ "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "45692.2",
-  "ETH-USDT-SWAP": "1388.34"
+  "BTC-USDT-SWAP": "45438.2",
+  "ETH-USDT-SWAP": "1384.42"
  },
- "realized": "0",
+ "realized": "-5.163309999999999999999999999",
  "risk_cap_skips": 180,
  "strategy": "S3-v4-maker-ab-combined-risk-cap",
- "trades": 0,
- "ts": "2026-12-14T22:42:00Z",
+ "trades": 1,
+ "ts": "2026-12-14T22:47:01Z",
  "vol_paused": false,
  "wins": 0
 }
