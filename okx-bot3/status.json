@@ -2,7 +2,7 @@
  "breakeven_moves": 0,
  "cash": "920.5078888888888888888888889",
  "combined_risk_pct": "0.004999999999999999999999999999",
- "equity": "999.0469150486000380655383845",
+ "equity": "998.8439056619982689486762612",
  "fees_paid": "0.04766666666666666666666666666",
  "halted": false,
  "levels": {
@@ -58,14 +58,14 @@
   }
  },
  "prices": {
-  "BTC-USDT-SWAP": "46430.8",
-  "ETH-USDT-SWAP": "1425.7"
+  "BTC-USDT-SWAP": "46391.1",
+  "ETH-USDT-SWAP": "1423.71"
  },
  "realized": "0",
  "risk_cap_skips": 167,
  "strategy": "S3-v4-maker-ab-combined-risk-cap",
  "trades": 0,
- "ts": "2026-12-14T21:51:58Z",
+ "ts": "2026-12-14T21:56:58Z",
  "vol_paused": false,
  "wins": 0
 }
