@@ -1,7 +1,7 @@
 {
- "ts_utc": "2026-12-15T15:56:47Z",
+ "ts_utc": "2026-12-15T16:01:50Z",
  "mode": "demo",
- "uptime_seconds": 212386,
+ "uptime_seconds": 212689,
  "api_stale_seconds": 0,
  "equity_start": "4993.4",
  "realized_total": "-22.43036",
@@ -15,16 +15,16 @@
  "positions": {},
  "levels": {
   "BTC-USDT-SWAP": {
-   "support": "45610.7",
+   "support": "43651.9",
    "resistance": "51126.6",
-   "prev_close": "46969.5",
-   "date": "2026-12-15"
+   "prev_close": "45038.7",
+   "date": "2026-12-16"
   },
   "ETH-USDT-SWAP": {
-   "support": "1401.61",
+   "support": "1350.01",
    "resistance": "1541.53",
-   "prev_close": "1458.23",
-   "date": "2026-12-15"
+   "prev_close": "1384.53",
+   "date": "2026-12-16"
   }
  },
  "last_decision": "暂停开仓：当日亏损达 2% 熔断"
