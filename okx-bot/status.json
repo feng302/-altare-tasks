@@ -1,7 +1,7 @@
 {
- "ts_utc": "2026-12-16T11:12:37Z",
+ "ts_utc": "2026-12-16T11:17:40Z",
  "mode": "demo",
- "uptime_seconds": 281736,
+ "uptime_seconds": 282039,
  "api_stale_seconds": 0,
  "equity_start": "4993.4",
  "realized_total": "-20.58470",
@@ -12,7 +12,20 @@
  "breakeven_count": 14,
  "total_halt": false,
  "halt_until": "",
- "positions": {},
+ "positions": {
+  "BTC-USDT-SWAP": {
+   "side": "long",
+   "entry": "43855.4",
+   "size": "0.92",
+   "stop": "42778.8",
+   "tp": "50870.9",
+   "algoId": "4191525629180887040",
+   "breakeven_done": false,
+   "support": "43651.9",
+   "resistance": "51126.6",
+   "open_ts": "1797419598110"
+  }
+ },
  "levels": {
   "BTC-USDT-SWAP": {
    "support": "43651.9",
@@ -27,5 +40,5 @@
    "date": "2026-12-16"
   }
  },
- "last_decision": "平仓 BTC-USDT-SWAP long pnl=0.61758"
+ "last_decision": "开仓 BTC-USDT-SWAP long 0.92 张 @ 43855.4，止损 42778.8 止盈 50870.9"
 }
