@@ -1,31 +1,18 @@
 {
- "ts_utc": "2026-12-16T18:37:05Z",
+ "ts_utc": "2026-12-16T18:42:08Z",
  "mode": "demo",
- "uptime_seconds": 308404,
+ "uptime_seconds": 308706,
  "api_stale_seconds": 0,
  "equity_start": "4993.4",
- "realized_total": "-20.75469",
- "wins": 30,
+ "realized_total": "-20.15121",
+ "wins": 31,
  "losses": 4,
- "trades": 34,
+ "trades": 35,
  "consec_losses": 0,
- "breakeven_count": 30,
+ "breakeven_count": 31,
  "total_halt": false,
  "halt_until": "",
- "positions": {
-  "BTC-USDT-SWAP": {
-   "side": "long",
-   "entry": "42834.2",
-   "size": "0.94",
-   "stop": "41780.9",
-   "tp": "50870.9",
-   "algoId": "4192330888337801216",
-   "breakeven_done": false,
-   "support": "42633.6",
-   "resistance": "51126.6",
-   "open_ts": "1797443596701"
-  }
- },
+ "positions": {},
  "levels": {
   "BTC-USDT-SWAP": {
    "support": "42633.6",
@@ -40,5 +27,5 @@
    "date": "2026-12-17"
   }
  },
- "last_decision": "平仓 ETH-USDT-SWAP long pnl=0.60873"
+ "last_decision": "平仓 BTC-USDT-SWAP long pnl=0.60348"
 }
