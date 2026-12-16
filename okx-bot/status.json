@@ -1,15 +1,15 @@
 {
- "ts_utc": "2026-12-16T13:13:49Z",
+ "ts_utc": "2026-12-16T13:18:53Z",
  "mode": "demo",
- "uptime_seconds": 289008,
+ "uptime_seconds": 289312,
  "api_stale_seconds": 0,
  "equity_start": "4993.4",
- "realized_total": "-19.98026",
- "wins": 15,
+ "realized_total": "-19.36925",
+ "wins": 16,
  "losses": 3,
- "trades": 18,
+ "trades": 19,
  "consec_losses": 0,
- "breakeven_count": 15,
+ "breakeven_count": 16,
  "total_halt": false,
  "halt_until": "",
  "positions": {},
@@ -27,5 +27,5 @@
    "date": "2026-12-16"
   }
  },
- "last_decision": "平仓 BTC-USDT-SWAP long pnl=0.60444"
+ "last_decision": "平仓 BTC-USDT-SWAP long pnl=0.61101"
 }
