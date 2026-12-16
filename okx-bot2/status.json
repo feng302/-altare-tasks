@@ -1,7 +1,7 @@
 {
  "breakeven_moves": 0,
  "cash": "829.8768864108780333237086833",
- "equity": "984.6405208315267795733045979",
+ "equity": "984.7167317347994957002666810",
  "fees_paid": "1.262841906180317357765131859",
  "halted": false,
  "levels": {
@@ -73,13 +73,13 @@
   }
  },
  "prices": {
-  "BTC-USDT-SWAP": "43990",
-  "ETH-USDT-SWAP": "1374.11"
+  "BTC-USDT-SWAP": "44021.5",
+  "ETH-USDT-SWAP": "1373.68"
  },
  "realized": "-15.57356287128503378662231945",
  "strategy": "S2-v3-paper-resonance-1R-breakeven",
  "trades": 3,
- "ts": "2026-12-16T12:03:53Z",
+ "ts": "2026-12-16T12:08:53Z",
  "vol_paused": false,
  "wins": 0
 }
