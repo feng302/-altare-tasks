@@ -39,14 +39,14 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "45765.8",
-  "ETH-USDT-SWAP": "1434.68"
+  "BTC-USDT-SWAP": "45721.2",
+  "ETH-USDT-SWAP": "1436.38"
  },
  "realized": "-10.32661999999999999999999999",
  "risk_cap_skips": 218,
  "strategy": "S3-v4-maker-ab-combined-risk-cap",
  "trades": 2,
- "ts": "2026-12-17T12:07:33Z",
+ "ts": "2026-12-17T12:12:33Z",
  "vol_paused": false,
  "wins": 0
 }
