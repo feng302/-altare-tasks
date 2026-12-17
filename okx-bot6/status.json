@@ -13,10 +13,10 @@
    ],
    "daily_close": "45514.6",
    "day": "2026-12-18",
-   "hour_key": "2026-12-18T02",
+   "hour_key": "2026-12-18T03",
    "hourly": [
-    "42466.4",
-    "46388"
+    "43330",
+    "46484.8"
    ],
    "ma20": "50400.77"
   },
@@ -27,9 +27,9 @@
    ],
    "daily_close": "1466.28",
    "day": "2026-12-18",
-   "hour_key": "2026-12-18T02",
+   "hour_key": "2026-12-18T03",
    "hourly": [
-    "1313",
+    "1340.05",
     "1508.7"
    ],
    "ma20": "1503.9145"
@@ -55,15 +55,15 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "46217.9",
-  "ETH-USDT-SWAP": "1488.06"
+  "BTC-USDT-SWAP": "46123.9",
+  "ETH-USDT-SWAP": "1483.95"
  },
  "realized": "0",
  "risk_cap_skips": 0,
  "strategy": "S6-v4-maker-trend-filter",
  "trades": 0,
  "trend_filter_skips": 0,
- "ts": "2026-12-17T18:56:21Z",
+ "ts": "2026-12-17T19:01:22Z",
  "vol_paused": false,
  "wins": 0
 }
