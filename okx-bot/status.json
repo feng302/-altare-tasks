@@ -1,7 +1,7 @@
 {
- "ts_utc": "2026-12-17T18:00:33Z",
+ "ts_utc": "2026-12-17T18:05:35Z",
  "mode": "demo",
- "uptime_seconds": 392611,
+ "uptime_seconds": 392914,
  "api_stale_seconds": 0,
  "equity_start": "4993.4",
  "realized_total": "-19.46577",
@@ -9,7 +9,7 @@
  "losses": 4,
  "trades": 36,
  "consec_losses": 0,
- "breakeven_count": 32,
+ "breakeven_count": 33,
  "total_halt": false,
  "halt_until": "",
  "positions": {
@@ -17,10 +17,10 @@
    "side": "short",
    "entry": "1491.65",
    "size": "2.79",
-   "stop": "1527.41",
+   "stop": "1489.42",
    "tp": "1308.99",
    "algoId": "4195214090052341760",
-   "breakeven_done": false,
+   "breakeven_done": true,
    "support": "1302.47",
    "resistance": "1497.46",
    "open_ts": "1797529522809"
