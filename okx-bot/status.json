@@ -1,8 +1,8 @@
 {
- "ts_utc": "2026-12-17T15:23:17Z",
+ "ts_utc": "2026-12-17T15:28:19Z",
  "mode": "demo",
- "uptime_seconds": 383176,
- "api_stale_seconds": 2,
+ "uptime_seconds": 383478,
+ "api_stale_seconds": 0,
  "equity_start": "4993.4",
  "realized_total": "-20.15121",
  "wins": 31,
