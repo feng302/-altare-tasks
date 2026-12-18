@@ -1,13 +1,13 @@
 {
- "ts_utc": "2026-12-18T16:46:21Z",
+ "ts_utc": "2026-12-18T16:51:45Z",
  "mode": "demo",
- "uptime_seconds": 474560,
+ "uptime_seconds": 474883,
  "api_stale_seconds": 0,
  "equity_start": "4993.4",
- "realized_total": "-12.74578",
- "wins": 43,
+ "realized_total": "-12.08428",
+ "wins": 44,
  "losses": 4,
- "trades": 47,
+ "trades": 48,
  "consec_losses": 0,
  "breakeven_count": 44,
  "total_halt": false,
@@ -15,15 +15,15 @@
  "positions": {
   "ETH-USDT-SWAP": {
    "side": "short",
-   "entry": "1504.89",
-   "size": "2.94",
-   "stop": "1502.64",
+   "entry": "1503.66",
+   "size": "2.83",
+   "stop": "1538.88",
    "tp": "1308.99",
-   "algoId": "4197988776230109184",
-   "breakeven_done": true,
+   "algoId": "4197999124148502528",
+   "breakeven_done": false,
    "support": "1302.47",
    "resistance": "1508.7",
-   "open_ts": "1797612214898"
+   "open_ts": "1797612523292"
   }
  },
  "levels": {
@@ -40,5 +40,5 @@
    "date": "2026-12-19"
   }
  },
- "last_decision": "开仓 ETH-USDT-SWAP short 2.94 张 @ 1504.89，止损 1538.88 止盈 1308.99"
+ "last_decision": "开仓 ETH-USDT-SWAP short 2.83 张 @ 1503.66，止损 1538.88 止盈 1308.99"
 }
