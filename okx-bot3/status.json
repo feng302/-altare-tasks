@@ -12,9 +12,9 @@
     "48733.5"
    ],
    "day": "2026-12-19",
-   "hour_key": "2026-12-19T23",
+   "hour_key": "2026-12-20T00",
    "hourly": [
-    "43983.1",
+    "45020.7",
     "47470"
    ]
   },
@@ -24,9 +24,9 @@
     "1508.7"
    ],
    "day": "2026-12-19",
-   "hour_key": "2026-12-19T23",
+   "hour_key": "2026-12-20T00",
    "hourly": [
-    "1424.16",
+    "1480.88",
     "1589.54"
    ]
   }
@@ -39,14 +39,14 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "47272.7",
-  "ETH-USDT-SWAP": "1562.04"
+  "BTC-USDT-SWAP": "47183.2",
+  "ETH-USDT-SWAP": "1562.12"
  },
  "realized": "-10.32661999999999999999999999",
  "risk_cap_skips": 218,
  "strategy": "S3-v4-maker-ab-combined-risk-cap",
  "trades": 2,
- "ts": "2026-12-19T15:57:03Z",
+ "ts": "2026-12-19T16:02:03Z",
  "vol_paused": false,
  "wins": 0
 }
