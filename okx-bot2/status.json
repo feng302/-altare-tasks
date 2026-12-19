@@ -11,10 +11,10 @@
     "48733.5"
    ],
    "day": "2026-12-19",
-   "hour_key": "2026-12-19T09",
+   "hour_key": "2026-12-19T10",
    "hourly": [
     "43806",
-    "46388"
+    "47273.2"
    ]
   },
   "ETH-USDT-SWAP": {
@@ -23,10 +23,10 @@
     "1508.7"
    ],
    "day": "2026-12-19",
-   "hour_key": "2026-12-19T09",
+   "hour_key": "2026-12-19T10",
    "hourly": [
     "1413.9",
-    "1565.42"
+    "1573.74"
    ]
   }
  },
@@ -36,13 +36,13 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "47024.1",
-  "ETH-USDT-SWAP": "1563.8"
+  "BTC-USDT-SWAP": "46950.3",
+  "ETH-USDT-SWAP": "1561.86"
  },
  "realized": "-26.00215277073638914316595236",
  "strategy": "S2-v3-paper-resonance-1R-breakeven",
  "trades": 5,
- "ts": "2026-12-19T01:56:28Z",
+ "ts": "2026-12-19T02:01:29Z",
  "vol_paused": false,
  "wins": 0
 }
