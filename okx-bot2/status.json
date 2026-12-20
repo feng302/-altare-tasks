@@ -36,13 +36,13 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "46449",
-  "ETH-USDT-SWAP": "1548.77"
+  "BTC-USDT-SWAP": "46497.2",
+  "ETH-USDT-SWAP": "1551.76"
  },
  "realized": "-26.00215277073638914316595236",
  "strategy": "S2-v3-paper-resonance-1R-breakeven",
  "trades": 5,
- "ts": "2026-12-20T09:23:05Z",
+ "ts": "2026-12-20T09:28:05Z",
  "vol_paused": false,
  "wins": 0
 }
