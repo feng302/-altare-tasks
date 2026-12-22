@@ -55,15 +55,15 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "47004.3",
-  "ETH-USDT-SWAP": "1522.7"
+  "BTC-USDT-SWAP": "46958.9",
+  "ETH-USDT-SWAP": "1520.19"
  },
  "realized": "0",
  "risk_cap_skips": 0,
  "strategy": "S6-v4-maker-trend-filter",
  "trades": 0,
  "trend_filter_skips": 0,
- "ts": "2026-12-22T20:54:11Z",
+ "ts": "2026-12-22T20:59:11Z",
  "vol_paused": false,
  "wins": 0
 }
