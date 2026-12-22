@@ -3,12 +3,12 @@
  "daily_halts": 0,
  "day_halted": false,
  "de_risk": false,
- "drawdown_from_peak": "0.01109775393860428327765989699",
- "equity": "990.2975932714614422363544349",
+ "drawdown_from_peak": "0.01170954192127789285531196325",
+ "equity": "989.6849420521452066488186171",
  "fees_paid": "0.9221438366802314613350879472",
  "halted": false,
  "losses": 7,
- "max_drawdown": "0.01165846516061813921807007418",
+ "max_drawdown": "0.01172350140350967413710957510",
  "pending": {},
  "positions": {
   "BTC-USDT-SWAP": {
@@ -25,8 +25,8 @@
   }
  },
  "prices": {
-  "BTC-USDT-SWAP": "45038.3",
-  "ETH-USDT-SWAP": "1461.41"
+  "BTC-USDT-SWAP": "45110.2",
+  "ETH-USDT-SWAP": "1464.46"
  },
  "realized": "-9.815225879673604512489903450",
  "rebalances": 11,
@@ -54,6 +54,6 @@
   "ETH-USDT-SWAP": "-192.3238991582271819743827313"
  },
  "trades": 7,
- "ts": "2026-12-22T18:21:04Z",
+ "ts": "2026-12-22T18:26:04Z",
  "wins": 0
 }
