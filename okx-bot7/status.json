@@ -1,7 +1,7 @@
 {
- "ts_utc": "2026-12-23T15:55:15Z",
+ "ts_utc": "2026-12-23T16:00:18Z",
  "mode": "demo",
- "uptime_seconds": 279766,
+ "uptime_seconds": 280069,
  "api_stale_seconds": 0,
  "equity_start": "4959.2706959312645",
  "realized_total": "-19.91771",
@@ -34,15 +34,15 @@
  "levels": {
   "BTC-USDT-SWAP": {
    "support": "42466.4",
-   "resistance": "47488",
-   "prev_close": "45542.7",
-   "date": "2026-12-23"
+   "resistance": "49577.9",
+   "prev_close": "46657.7",
+   "date": "2026-12-24"
   },
   "ETH-USDT-SWAP": {
    "support": "1302.47",
    "resistance": "1589.54",
-   "prev_close": "1475.28",
-   "date": "2026-12-23"
+   "prev_close": "1500.36",
+   "date": "2026-12-24"
   }
  },
  "last_decision": "开仓 BTC-USDT-SWAP short 0.94 张 @ 47379.9，止损 48437.8 止盈 42678.8"
