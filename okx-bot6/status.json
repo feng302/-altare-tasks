@@ -9,43 +9,43 @@
   "BTC-USDT-SWAP": {
    "daily": [
     "42466.4",
-    "47488"
+    "49577.9"
    ],
-   "daily_close": "45542.7",
-   "day": "2026-12-23",
-   "hour_key": "2026-12-24T07",
+   "daily_close": "46657.7",
+   "day": "2026-12-24",
+   "hour_key": "2026-12-24T08",
    "hourly": [
     "46106.4",
-    "48779.7"
+    "48140"
    ],
-   "ma20": "46935.445"
+   "ma20": "46536.115"
   },
   "ETH-USDT-SWAP": {
    "daily": [
     "1302.47",
     "1589.54"
    ],
-   "daily_close": "1475.28",
-   "day": "2026-12-23",
-   "hour_key": "2026-12-24T07",
+   "daily_close": "1500.36",
+   "day": "2026-12-24",
+   "hour_key": "2026-12-24T08",
    "hourly": [
     "1481.01",
-    "1567.34"
+    "1549.36"
    ],
-   "ma20": "1465.9435"
+   "ma20": "1460.454"
   }
  },
  "losses": 0,
  "ma20": {
   "BTC-USDT-SWAP": {
-   "above_ma20": false,
-   "daily_close": "45542.7",
-   "ma20": "46935.445"
+   "above_ma20": true,
+   "daily_close": "46657.7",
+   "ma20": "46536.115"
   },
   "ETH-USDT-SWAP": {
    "above_ma20": true,
-   "daily_close": "1475.28",
-   "ma20": "1465.9435"
+   "daily_close": "1500.36",
+   "ma20": "1460.454"
   }
  },
  "maker_fills": 0,
@@ -55,15 +55,15 @@
  "pending": {},
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "46996.5",
-  "ETH-USDT-SWAP": "1525.01"
+  "BTC-USDT-SWAP": "47092.8",
+  "ETH-USDT-SWAP": "1527.04"
  },
  "realized": "0",
  "risk_cap_skips": 0,
  "strategy": "S6-v4-maker-trend-filter",
  "trades": 0,
  "trend_filter_skips": 0,
- "ts": "2026-12-23T23:56:42Z",
+ "ts": "2026-12-24T00:01:42Z",
  "vol_paused": false,
  "wins": 0
 }
