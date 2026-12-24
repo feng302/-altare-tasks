@@ -1,14 +1,14 @@
 {
- "ts_utc": "2026-12-24T16:38:41Z",
+ "ts_utc": "2026-12-24T16:43:44Z",
  "mode": "demo",
- "uptime_seconds": 368772,
+ "uptime_seconds": 369075,
  "api_stale_seconds": 0,
  "equity_start": "4959.2706959312645",
- "realized_total": "-19.25031",
+ "realized_total": "-29.19711",
  "wins": 1,
- "losses": 2,
- "trades": 3,
- "consec_losses": 0,
+ "losses": 3,
+ "trades": 4,
+ "consec_losses": 1,
  "breakeven_count": 1,
  "partial_count": 0,
  "total_halt": false,
@@ -29,22 +29,6 @@
    "support": "1302.47",
    "resistance": "1589.54",
    "open_ts": "1798124724268"
-  },
-  "BTC-USDT-SWAP": {
-   "side": "short",
-   "entry": "49341.5",
-   "size": "0.81",
-   "stop": "50569.5",
-   "tp": "42678.8",
-   "algoId": "4215190150919340032",
-   "breakeven_done": false,
-   "initial_stop": "50569.5",
-   "midpoint": "46022.15",
-   "partial_done": false,
-   "orig_size": "0.81",
-   "support": "42466.4",
-   "resistance": "49577.9",
-   "open_ts": "1798124855808"
   }
  },
  "levels": {
@@ -61,5 +45,5 @@
    "date": "2026-12-25"
   }
  },
- "last_decision": "开仓 BTC-USDT-SWAP short 0.81 张 @ 49341.5，止损 50569.5 止盈 42678.8"
+ "last_decision": "平仓 BTC-USDT-SWAP short pnl=-9.94680"
 }
