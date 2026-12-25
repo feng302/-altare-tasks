@@ -1,35 +1,19 @@
 {
- "ts_utc": "2026-12-25T11:59:36Z",
+ "ts_utc": "2026-12-25T12:09:42Z",
  "mode": "demo",
- "uptime_seconds": 438427,
+ "uptime_seconds": 439033,
  "api_stale_seconds": 0,
  "equity_start": "4959.2706959312645",
- "realized_total": "-27.93356",
+ "realized_total": "-37.87606",
  "wins": 3,
- "losses": 3,
- "trades": 6,
- "consec_losses": 0,
+ "losses": 4,
+ "trades": 7,
+ "consec_losses": 1,
  "breakeven_count": 3,
  "partial_count": 0,
  "total_halt": false,
  "halt_until": "",
  "positions": {
-  "BTC-USDT-SWAP": {
-   "side": "short",
-   "entry": "49684.5",
-   "size": "0.82",
-   "stop": "50897.0",
-   "tp": "44025.1",
-   "algoId": "4216905206309761025",
-   "breakeven_done": false,
-   "initial_stop": "50897.0",
-   "midpoint": "46852.5",
-   "partial_done": false,
-   "orig_size": "0.82",
-   "support": "43806",
-   "resistance": "49899",
-   "open_ts": "1798175968451"
-  },
   "ETH-USDT-SWAP": {
    "side": "short",
    "entry": "1596.46",
@@ -61,5 +45,5 @@
    "date": "2026-12-25"
   }
  },
- "last_decision": "开仓 ETH-USDT-SWAP short 2.53 张 @ 1596.46，止损 1635.95 止盈 1420.97"
+ "last_decision": "平仓 BTC-USDT-SWAP short pnl=-9.94250"
 }
