@@ -1,7 +1,7 @@
 {
- "ts_utc": "2027-01-01T15:58:07Z",
+ "ts_utc": "2027-01-01T16:03:10Z",
  "mode": "demo",
- "uptime_seconds": 1057538,
+ "uptime_seconds": 1057841,
  "api_stale_seconds": 0,
  "equity_start": "4959.2706959312645",
  "realized_total": "-56.44720",
@@ -35,14 +35,14 @@
   "BTC-USDT-SWAP": {
    "support": "47650",
    "resistance": "51724.4",
-   "prev_close": "49627.2",
-   "date": "2027-01-01"
+   "prev_close": "49077",
+   "date": "2027-01-02"
   },
   "ETH-USDT-SWAP": {
    "support": "1520.7",
    "resistance": "1660.21",
-   "prev_close": "1609.01",
-   "date": "2027-01-01"
+   "prev_close": "1616.31",
+   "date": "2027-01-02"
   }
  },
  "last_decision": "平仓 ETH-USDT-SWAP short pnl=0.72414"
