@@ -1,36 +1,19 @@
 {
- "ts_utc": "2027-01-01T16:03:10Z",
+ "ts_utc": "2027-01-01T16:08:12Z",
  "mode": "demo",
- "uptime_seconds": 1057841,
+ "uptime_seconds": 1058143,
  "api_stale_seconds": 0,
  "equity_start": "4959.2706959312645",
- "realized_total": "-56.44720",
- "wins": 5,
+ "realized_total": "-55.84996",
+ "wins": 6,
  "losses": 6,
- "trades": 11,
+ "trades": 12,
  "consec_losses": 0,
  "breakeven_count": 6,
  "partial_count": 0,
  "total_halt": false,
  "halt_until": "",
- "positions": {
-  "BTC-USDT-SWAP": {
-   "side": "short",
-   "entry": "50436.1",
-   "size": "0.79",
-   "stop": "50360.5",
-   "tp": "46858.2",
-   "algoId": "4233703590101106688",
-   "breakeven_done": true,
-   "initial_stop": "51699.8",
-   "midpoint": "48655.5",
-   "partial_done": false,
-   "orig_size": "0.79",
-   "support": "46625",
-   "resistance": "50686",
-   "open_ts": "1798676599297"
-  }
- },
+ "positions": {},
  "levels": {
   "BTC-USDT-SWAP": {
    "support": "47650",
@@ -45,5 +28,5 @@
    "date": "2027-01-02"
   }
  },
- "last_decision": "平仓 ETH-USDT-SWAP short pnl=0.72414"
+ "last_decision": "平仓 BTC-USDT-SWAP short pnl=0.59724"
 }
