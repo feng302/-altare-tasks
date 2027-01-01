@@ -2,7 +2,7 @@
  "breakeven_moves": 0,
  "cash": "920.5078888888888888888888889",
  "combined_risk_pct": "0.005000000000000000000000000",
- "equity": "1001.019527032358288350618168",
+ "equity": "1000.944897283711281793736252",
  "fees_paid": "0.04766666666666666666666666666",
  "halted": false,
  "levels": {
@@ -13,10 +13,10 @@
    ],
    "daily_close": "49627.2",
    "day": "2027-01-01",
-   "hour_key": "2027-01-01T23",
+   "hour_key": "2027-01-02T00",
    "hourly": [
     "48548",
-    "50804.7"
+    "49769"
    ],
    "ma20": "47294.755"
   },
@@ -27,10 +27,10 @@
    ],
    "daily_close": "1609.01",
    "day": "2027-01-01",
-   "hour_key": "2027-01-01T23",
+   "hour_key": "2027-01-02T00",
    "hourly": [
     "1576.16",
-    "1638.75"
+    "1626.49"
    ],
    "ma20": "1510.984"
   }
@@ -73,15 +73,15 @@
   }
  },
  "prices": {
-  "BTC-USDT-SWAP": "49080",
-  "ETH-USDT-SWAP": "1615.63"
+  "BTC-USDT-SWAP": "49064.7",
+  "ETH-USDT-SWAP": "1615.96"
  },
  "realized": "0",
  "risk_cap_skips": 0,
  "strategy": "S6-v4-maker-trend-filter",
  "trades": 0,
  "trend_filter_skips": 0,
- "ts": "2027-01-01T15:58:12Z",
+ "ts": "2027-01-01T16:03:12Z",
  "vol_paused": false,
  "wins": 0
 }
