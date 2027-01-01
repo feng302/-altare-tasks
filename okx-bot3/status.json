@@ -2,7 +2,7 @@
  "breakeven_moves": 0,
  "cash": "904.8749588888888888888888888",
  "combined_risk_pct": "0.004999999999999999999999999999",
- "equity": "984.1342736676160495677809423",
+ "equity": "982.8995762209563783540698545",
  "fees_paid": "0.5405966666666666666666666667",
  "halted": false,
  "levels": {
@@ -33,7 +33,7 @@
  },
  "losses": 3,
  "maker_fills": 4,
- "max_drawdown": "0.01798730788811262948295026525",
+ "max_drawdown": "0.01869099993438571673652941780",
  "missed_fills": 0,
  "partial_exits": 0,
  "pending": {},
@@ -58,14 +58,14 @@
   }
  },
  "prices": {
-  "BTC-USDT-SWAP": "47660.6",
-  "ETH-USDT-SWAP": "1565.49"
+  "BTC-USDT-SWAP": "47413.5",
+  "ETH-USDT-SWAP": "1561.08"
  },
  "realized": "-15.48992999999999999999999999",
- "risk_cap_skips": 219,
+ "risk_cap_skips": 227,
  "strategy": "S3-v4-maker-ab-combined-risk-cap",
  "trades": 3,
- "ts": "2027-01-01T22:42:15Z",
+ "ts": "2027-01-01T22:47:15Z",
  "vol_paused": false,
  "wins": 0
 }
