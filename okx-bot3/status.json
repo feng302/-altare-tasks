@@ -1,9 +1,9 @@
 {
  "breakeven_moves": 0,
- "cash": "904.8749588888888888888888888",
- "combined_risk_pct": "0.004999999999999999999999999999",
- "equity": "980.2113235851696397341727876",
- "fees_paid": "0.5405966666666666666666666667",
+ "cash": "979.1560933333333333333333332",
+ "combined_risk_pct": "0.004999999999999999999999999998",
+ "equity": "979.1560933333333333333333332",
+ "fees_paid": "0.6572400000000000000000000000",
  "halted": false,
  "levels": {
   "BTC-USDT-SWAP": {
@@ -31,41 +31,31 @@
    ]
   }
  },
- "losses": 3,
+ "losses": 4,
  "maker_fills": 4,
- "max_drawdown": "0.02132260855849776573519812056",
+ "max_drawdown": "0.02202521876708459055443661935",
  "missed_fills": 0,
  "partial_exits": 0,
- "pending": {},
- "positions": {
-  "BTC-USDT-SWAP": {
-   "be_moved": false,
-   "entry": "47697.650",
-   "initial_stop": "46697.00",
-   "margin": "79.44444444444444444444444443",
+ "pending": {
+  "ETH-USDT-SWAP": {
+   "limit": "1522.2207",
    "notional": "238.3333333333333333333333333",
-   "opened_at": "2027-01-01T21:40:11Z",
-   "peak": "47946.6",
-   "qty": "0.004996752111127766951481537000",
-   "realized_cum": "-0.04766666666666666666666666666",
-   "rung_idx": 0,
-   "rungs": [
-    "48700.225",
-    "49138.180"
-   ],
-   "stop": "46697.00",
-   "trailing": false
+   "placed_at": "2027-01-02T00:25:20Z",
+   "stop": "1490.286",
+   "support": "1520.7",
+   "tf": "daily"
   }
  },
+ "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "46875.5",
-  "ETH-USDT-SWAP": "1537.91"
+  "BTC-USDT-SWAP": "46627.7",
+  "ETH-USDT-SWAP": "1531.42"
  },
- "realized": "-15.48992999999999999999999999",
+ "realized": "-20.65323999999999999999999999",
  "risk_cap_skips": 334,
  "strategy": "S3-v4-maker-ab-combined-risk-cap",
- "trades": 3,
- "ts": "2027-01-02T00:22:19Z",
+ "trades": 4,
+ "ts": "2027-01-02T00:27:20Z",
  "vol_paused": false,
  "wins": 0
 }
