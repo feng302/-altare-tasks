@@ -13,9 +13,9 @@
    ],
    "daily_close": "49077",
    "day": "2027-01-02",
-   "hour_key": "2027-01-02T08",
+   "hour_key": "2027-01-02T09",
    "hourly": [
-    "46946.8",
+    "46367",
     "49643.5"
    ],
    "ma20": "47344.745"
@@ -27,9 +27,9 @@
    ],
    "daily_close": "1616.31",
    "day": "2027-01-02",
-   "hour_key": "2027-01-02T08",
+   "hour_key": "2027-01-02T09",
    "hourly": [
-    "1541.8",
+    "1524.19",
     "1630"
    ],
    "ma20": "1518.2335"
@@ -64,15 +64,15 @@
  },
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "46813.5",
-  "ETH-USDT-SWAP": "1534.41"
+  "BTC-USDT-SWAP": "46833",
+  "ETH-USDT-SWAP": "1537.32"
  },
  "realized": "-10.32661999999999999999999999",
  "risk_cap_skips": 78,
  "strategy": "S6-v4-maker-trend-filter",
  "trades": 2,
  "trend_filter_skips": 0,
- "ts": "2027-01-02T00:58:39Z",
+ "ts": "2027-01-02T01:03:39Z",
  "vol_paused": false,
  "wins": 0
 }
