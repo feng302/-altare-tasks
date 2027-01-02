@@ -12,7 +12,7 @@
     "51724.4"
    ],
    "day": "2027-01-02",
-   "hour_key": "2027-01-02T09",
+   "hour_key": "2027-01-02T10",
    "hourly": [
     "46367",
     "49643.5"
@@ -24,7 +24,7 @@
     "1660.21"
    ],
    "day": "2027-01-02",
-   "hour_key": "2027-01-02T09",
+   "hour_key": "2027-01-02T10",
    "hourly": [
     "1524.19",
     "1630"
@@ -48,14 +48,14 @@
  },
  "positions": {},
  "prices": {
-  "BTC-USDT-SWAP": "47162.4",
-  "ETH-USDT-SWAP": "1547.34"
+  "BTC-USDT-SWAP": "47191.2",
+  "ETH-USDT-SWAP": "1548.66"
  },
  "realized": "-20.65323999999999999999999999",
  "risk_cap_skips": 334,
  "strategy": "S3-v4-maker-ab-combined-risk-cap",
  "trades": 4,
- "ts": "2027-01-02T01:57:24Z",
+ "ts": "2027-01-02T02:02:24Z",
  "vol_paused": false,
  "wins": 0
 }
